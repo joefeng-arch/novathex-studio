@@ -1,0 +1,11 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" rx="80" fill="#0A0E27"/>
+  <text x="250" y="270" text-anchor="middle" 
+        font-family="Space Grotesk, system-ui, sans-serif" 
+        font-size="180" font-weight="700" letter-spacing="-8">
+    <tspan fill="#F5F5F7">n</tspan><tspan fill="#00D9FF">x</tspan>
+  </text>
+  <text x="250" y="350" text-anchor="middle" fill="#F5F5F7" 
+        font-family="Space Grotesk, system-ui, sans-serif" 
+        font-size="22" font-weight="400" letter-spacing="6" opacity="0.5">NOVATHEX</text>
+</svg>
