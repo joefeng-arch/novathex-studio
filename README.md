@@ -1,14 +1,11 @@
 # Novathex Studio
 
-> AI Video Ads. Made Faster. Built to Convert.
+Website for Novathex Studio, run by Siyinghui (Chongqing) Technology Co., Ltd.
 
-Marketing website for Novathex Studio — an AI-powered creative studio for DTC and SaaS brands.
+Static HTML, CSS and a small script. No build step on Cloudflare Pages: pushing to `main` publishes the site.
 
-## Tech Stack
+- `index.html`, `privacy.html`, `styles.css`, `script.js`: the pages
+- `assets/`: font (self-hosted), icons, share image
+- `_headers`: security headers for Cloudflare Pages
 
-- **HTML5 + CSS3 + Vanilla JavaScript** (no framework)
-- **Google Fonts** (Space Grotesk)
-- **Web3Forms** (contact form backend)
-- **Cloudflare Pages** (hosting & CDN)
-
-## Project Structure
+The contact form is delivered by Web3Forms. The storyboard on the home page is an invented example, not client work. When real work is ready, add it above the storyboard.
